@@ -13,6 +13,7 @@ simple colors and a lively summer beach scene. I hope to retain the original pai
 
 ![beach](./image/beach.png)
 
+
 ## **Part 2: Coding Technique Exploration**
 
 ### **1.Lines Silhouette**
